@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "name": "PENGEE",
+  "discoverable": true,
+  "apps": [
+    {
+      "id": "0x000000D1",
+      "name": "SensNES",
+      "version": "0.2.0",
+      "versionCode": 2,
+      "summary": "Nintendo Entertainment System for the head unit",
+      "author": "penge",
+      "url": "packages/0x000000D1-0.2.0.zip",
+      "size": 722724,
+      "sha256": "93d850c9a44d5de85c5e7ad0a944ca1a523b0827d3a15d8a609d306ccc0e421b",
+      "ihu": [
+        "3.0",
+        "3.2"
+      ],
+      "icon": "images/0x000000D1.png"
+    },
+    {
+      "id": "0x000000D2",
+      "name": "SenSNES9x",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Super Nintendo Entertainment System for the head unit",
+      "author": "penge",
+      "url": "packages/0x000000D2-0.1.0.zip",
+      "size": 1123357,
+      "sha256": "0d0ac55292d02fa5748096d399d20614a01b445649860fb0d915346b15705169",
+      "ihu": [
+        "3.0",
+        "3.1",
+        "3.2"
+      ],
+      "icon": "images/0x000000D2.png"
+    },
+    {
+      "id": "0x00000082",
+      "name": "SensusProbe",
+      "version": "RH",
+      "versionCode": 1,
+      "summary": "Storage inventory + selective eMMC/NOR capture for the head unit",
+      "author": "penge",
+      "url": "packages/0x00000082-RH.vbf",
+      "size": 226057,
+      "sha256": "3637cae6181c0140494b73f72e30d9c347423f4011143ce52b476b30d0e9e586",
+      "ihu": [
+        "3.2"
+      ],
+      "icon": "images/0x00000082.png"
+    }
+  ]
+}
