@@ -17,7 +17,8 @@
         "3.0",
         "3.2"
       ],
-      "icon": "images/0x000000D1.png"
+      "icon": "images/0x000000D1.png",
+      "page": "docs/SensNES.md"
     },
     {
       "id": "0x000000D2",
@@ -34,22 +35,36 @@
         "3.1",
         "3.2"
       ],
-      "icon": "images/0x000000D2.png"
+      "icon": "images/0x000000D2.png",
+      "page": "docs/SenSNES9x.md"
     },
     {
       "id": "0x00000082",
       "name": "SensusProbe",
       "version": "RH",
-      "versionCode": 1,
+      "versionCode": 2,
       "summary": "Storage inventory + selective eMMC/NOR capture for the head unit",
       "author": "pengee",
-      "url": "packages/0x00000082-RH.vbf",
-      "size": 226057,
-      "sha256": "3637cae6181c0140494b73f72e30d9c347423f4011143ce52b476b30d0e9e586",
+      "url": "packages/0x00000082-RH.zip",
+      "size": 95254,
+      "sha256": "8f9f809da19fd7a04780dc7c8b552385503c973a8c91e2d83fe7e191b18b8b1f",
       "ihu": [
         "3.2"
       ],
-      "icon": "images/0x00000082.png"
+      "icon": "images/0x00000082.png",
+      "versions": [
+        {
+          "version": "RH",
+          "versionCode": 1,
+          "url": "packages/0x00000082-RH.vbf",
+          "size": 226057,
+          "sha256": "3637cae6181c0140494b73f72e30d9c347423f4011143ce52b476b30d0e9e586",
+          "ihu": [
+            "3.2"
+          ]
+        }
+      ],
+      "page": "docs/SensusProbe.md"
     }
   ]
 }
