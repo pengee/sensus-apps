@@ -6,37 +6,64 @@
     {
       "id": "0x000000D1",
       "name": "SensNES",
-      "version": "0.2.0",
-      "versionCode": 2,
+      "version": "0.3.1",
+      "versionCode": 5,
       "summary": "Nintendo Entertainment System for the head unit",
       "author": "pengee",
-      "url": "packages/0x000000D1-0.2.0.zip",
-      "size": 722724,
-      "sha256": "bfde2996a6ab50c8138e731f764966400b96899b316db7423b45108caa2b2a49",
+      "url": "packages/0x000000D1-0.3.1.zip",
+      "size": 728307,
+      "sha256": "bf54062f1a107aeddab60e0ff004687566d70456caebf43b0e62f4850ae8d7d0",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "icon": "images/0x000000D1.png",
-      "page": "docs/SensNES.md"
+      "page": "docs/SensNES.md",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "versionCode": 2,
+          "url": "packages/0x000000D1-0.2.0.zip",
+          "size": 722724,
+          "sha256": "bfde2996a6ab50c8138e731f764966400b96899b316db7423b45108caa2b2a49",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        }
+      ]
     },
     {
       "id": "0x000000D2",
       "name": "SenSNES9x",
-      "version": "0.1.0",
-      "versionCode": 1,
+      "version": "0.3.1",
+      "versionCode": 5,
       "summary": "Super Nintendo Entertainment System for the head unit",
       "author": "pengee",
-      "url": "packages/0x000000D2-0.1.0.zip",
-      "size": 1123358,
-      "sha256": "43d6f37f463ee654198fc770aa5e387fbfa848903e14d6dfcc61fe34afba5ad2",
+      "url": "packages/0x000000D2-0.3.1.zip",
+      "size": 1147460,
+      "sha256": "84434906712aa43c48cd9cfe2d14d3a11638471c2d242e0049aecb5f5369123d",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
       "icon": "images/0x000000D2.png",
-      "page": "docs/SenSNES9x.md"
+      "page": "docs/SenSNES9x.md",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "versionCode": 1,
+          "url": "packages/0x000000D2-0.1.0.zip",
+          "size": 1123358,
+          "sha256": "43d6f37f463ee654198fc770aa5e387fbfa848903e14d6dfcc61fe34afba5ad2",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        }
+      ]
     },
     {
       "id": "0x00000082",
