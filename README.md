@@ -6,8 +6,8 @@ Apps for SPAppstore, the app installer for the head unit.
 
 | App | Version | Units | Description |
 | --- | --- | --- | --- |
-| [SensNES](docs/SensNES.md) | 0.2.0 | 3.0, 3.2 | Nintendo Entertainment System for the head unit |
-| [SenSNES9x](docs/SenSNES9x.md) | 0.1.0 | 3.0, 3.1, 3.2 | Super Nintendo Entertainment System for the head unit |
+| [SensNES](docs/SensNES.md) | 0.3.1 | 3.0, 3.2 | Nintendo Entertainment System for the head unit |
+| [SenSNES9x](docs/SenSNES9x.md) | 0.3.1 | 3.0, 3.1, 3.2 | Super Nintendo Entertainment System for the head unit |
 | [SensusProbe](docs/SensusProbe.md) | RH | 3.2 | Storage inventory + selective eMMC/NOR capture |
 
 ## Add this repository
